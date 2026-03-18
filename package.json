@@ -1,0 +1,13 @@
+{
+  "name": "creative-studio",
+  "version": "1.0.0",
+  "description": "Creative Studio Static Site",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
